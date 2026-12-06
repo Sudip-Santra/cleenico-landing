@@ -1,0 +1,8 @@
+# Installers: copied in from the cleenico repo (desktop/releases.ps1), uploaded to Hostinger separately
+/releases/
+
+# OS / editor
+Thumbs.db
+Desktop.ini
+.DS_Store
+.vscode/

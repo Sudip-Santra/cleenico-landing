@@ -1,0 +1,17 @@
+{
+  "name": "Cleenico - Free Clinic Management Software for Doctors",
+  "short_name": "Cleenico",
+  "description": "Free clinic management software for doctors: patient records, visit history and prescriptions on your own letterhead.",
+  "start_url": "/",
+  "scope": "/",
+  "display": "browser",
+  "lang": "en-IN",
+  "background_color": "#ffffff",
+  "theme_color": "#0b5d56",
+  "icons": [
+    { "src": "/img/icon-192.png", "sizes": "192x192", "type": "image/png" },
+    { "src": "/img/icon-512.png", "sizes": "512x512", "type": "image/png" },
+    { "src": "/img/icon-maskable-512.png", "sizes": "512x512", "type": "image/png", "purpose": "maskable" },
+    { "src": "/img/favicon.svg", "sizes": "any", "type": "image/svg+xml" }
+  ]
+}

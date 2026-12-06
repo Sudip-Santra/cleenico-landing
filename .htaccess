@@ -1,0 +1,71 @@
+# Cleenico landing page (Apache / Hostinger).
+# Clean URLs: every page is a folder with an index.html, served without the slash or the file name.
+#   /terms             -> serves terms/index.html
+#   /terms/            -> 301 to /terms
+#   /terms/index.html  -> 301 to /terms
+#   /index.html        -> 301 to /
+
+Options -Indexes -MultiViews
+DirectoryIndex index.html
+DirectorySlash Off
+
+RewriteEngine On
+
+# 1. One address only: www.cleenico.com -> https://cleenico.com, in one hop (search engines see a single site)
+RewriteCond %{HTTP_HOST} ^www\.(.+)$ [NC]
+RewriteRule ^ https://%1%{REQUEST_URI} [R=301,L,NE]
+
+# 1b. HTTPS only (Hostinger's free SSL must be active for the domain)
+RewriteCond %{HTTPS} off
+RewriteRule ^ https://%{HTTP_HOST}%{REQUEST_URI} [R=301,L,NE]
+
+# 2. Anything typed with index.html -> the clean URL (checks what the visitor typed, so the internal rewrite below can't loop)
+RewriteCond %{THE_REQUEST} \s/+([^?\s]*?)/?index\.html[\s?] [NC]
+RewriteRule ^ /%1 [R=301,L,NE]
+
+# 3. A folder with a trailing slash -> without it (the root "/" stays as it is)
+RewriteCond %{REQUEST_FILENAME} -d
+RewriteRule ^(.+)/$ /$1 [R=301,L]
+
+# 4. Serve /terms from terms/index.html, without changing the address
+RewriteCond %{REQUEST_FILENAME} -d
+RewriteCond %{REQUEST_FILENAME}/index.html -f
+RewriteRule ^(.+)$ /$1/index.html [L]
+
+# Installers in /releases (copied from the cleenico repo, desktop/releases.ps1): always download (never open in the browser), correct types
+AddType application/vnd.microsoft.portable-executable .exe
+AddType application/x-msi .msi
+AddType application/zip .zip
+<IfModule mod_headers.c>
+  <FilesMatch "\.(exe|msi|zip)$">
+    Header set Content-Disposition "attachment"
+    Header set X-Robots-Tag "noindex"
+    Header set X-Content-Type-Options "nosniff"
+  </FilesMatch>
+</IfModule>
+
+# Text files in UTF-8 (robots.txt, llms.txt, llms-full.txt, sitemap.xml, site.webmanifest)
+AddType application/manifest+json .webmanifest
+AddType text/plain .txt
+AddCharset utf-8 .html .css .js .json .txt .xml .webmanifest .svg
+
+# Unknown pages go home
+ErrorDocument 404 /
+
+# Caching: pages always fresh, CSS/JS for a day, fonts and images for a month
+<IfModule mod_headers.c>
+  <FilesMatch "\.(html|json|txt|xml|webmanifest)$">
+    Header set Cache-Control "no-cache"
+  </FilesMatch>
+  <FilesMatch "\.(css|js)$">
+    Header set Cache-Control "public, max-age=86400"
+  </FilesMatch>
+  <FilesMatch "\.(svg|woff2|png|jpg|jpeg|webp|ico)$">
+    Header set Cache-Control "public, max-age=2592000"
+  </FilesMatch>
+</IfModule>
+
+# Compression
+<IfModule mod_deflate.c>
+  AddOutputFilterByType DEFLATE text/html text/css application/javascript application/json application/manifest+json image/svg+xml application/xml text/xml text/plain
+</IfModule>

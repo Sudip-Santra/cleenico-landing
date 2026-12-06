@@ -1,0 +1,145 @@
+# Cleenico - Free Clinic Management Software for Doctors
+
+> Cleenico keeps patient records and the full visit history, writes prescriptions in about a minute and prints them on the doctor's own letterhead, A5 or A4. It is free. It runs offline on a Windows PC, or on-premise on the clinic's own server for every computer, phone and tablet. There is no cloud and no online sign-up.
+
+Website: https://cleenico.com/
+Download (Windows): https://cleenico.com/download
+Book a demo: https://cleenico.com/#contact
+Last updated: 06 Dec 2026
+
+## What Cleenico does
+
+Cleenico does a few things and does them well: find the patient, write the prescription, print it on your letterhead. A whole visit takes about a minute.
+
+1. **Find the patient.** Search by name, phone or patient code as you type.
+2. **Write the prescription.** Complaint, diagnosis, medicines, advice and follow-up on one screen.
+3. **Print or save as PDF.** On your letterhead, A5 or A4, in one click.
+
+## Patient history: every visit on one page
+
+Open a patient and their whole history is there, latest visit first. No files to search and no old register to dig through.
+
+- **Latest first:** today's visit on top, the first visit at the bottom.
+- **All at a glance:** complaint, diagnosis, medicines and follow-up in each row.
+- **Reprint any visit:** last week or three years ago, the prescription is one click away. It is rebuilt from the visit data each time; prescriptions are never stored as files.
+
+## Features
+
+- **Patients in seconds:** only name, phone and age. Enter an age or a date of birth and the other is worked out.
+- **Follow-up in one tap:** +3 days, +1 week, +2 weeks or +1 month. The date prints on the prescription and shows in the history.
+- **Fast medicine entry:** dosage, frequency such as 1-0-1, timing (before or after food, empty stomach, bedtime) and duration. Repeat the last visit's medicines with one click.
+- **Your letterhead:** three templates, A5 or A4, your clinic details, two locations with timings, a footer note and a signature line.
+- **Staff accounts:** add users, make them inactive, reset passwords. No complicated roles to set up.
+- **Your colour, light or dark:** pick a theme colour and the whole app follows. Dark mode for late evenings.
+
+## Two ways to run it
+
+There is no shared cloud and no online sign-up. Cleenico runs on a computer or a server that belongs to the clinic, so patient data never sits with anyone else.
+
+| | Windows app | On-premise |
+|---|---|---|
+| Devices | This computer only | Any PC, phone or tablet on the clinic network |
+| Users | One person at a time, each with their own login | Many at the same time |
+| Phone and tablet | Not available | Installable app, no app store |
+| Sync | None; the data never leaves the PC | Not needed; all devices share one server |
+| Internet | Not needed | Not needed on the clinic network |
+| Backups | Automatic daily copy (last 14 kept), plus one-click backup | On your server |
+| Setup | EXE or MSI installer, no admin rights | Installed for you on a server your clinic buys |
+| Price | Free | Software free; any setup fee agreed in writing first |
+| Best for | A doctor working alone at one desk | Clinics with staff at the desk and more than one device |
+
+## Prescriptions: your letterhead, your way
+
+Your name, degrees, registration number, clinic, addresses and timings are all editable. Pick a template, choose A5 or A4 and see it change live. Then print it or download a PDF, for today's visit or one from years ago.
+
+- **Templates:** Classic (double rule, tinted strip), Modern (colour band, accent bars), Minimal (black and white, thin lines).
+- **Letterhead layouts:** doctor left, clinic left, or centred.
+- **Paper:** A5 or A4, switch any time.
+- **Multi-location:** addresses and timings for each clinic.
+- **One click:** on Windows the PDF goes straight to the Downloads folder.
+- The prescription shows the patient's name, phone and the date, the complaint and diagnosis, a medicines table, advice, the follow-up date, an optional signature line and a footer note.
+
+## Security and privacy
+
+Patient records stay private, stay put and are never thrown away by accident.
+
+- **Account lockout:** five wrong passwords lock the account for 15 minutes.
+- **Short sessions:** idle sessions end after 30 minutes; no "remember me" on shared desks.
+- **Instant sign-out:** make a user inactive and they are signed out everywhere, at once.
+- **Nothing cached:** patient pages are never kept in the browser or the offline cache.
+- **No lost records:** deleted patients and visits are hidden, never erased from the database.
+- **Strict headers:** HTTPS only, a strict content policy and no third-party scripts.
+
+## Download for Windows
+
+Free download, current version 1.1.0 (05 Dec 2026). Works on Windows 10 or 11, 64-bit. No internet needed.
+
+- **EXE installer (recommended):** double-click to install; no admin rights needed. About 12 MB.
+- **MSI installer:** the same app, for IT tools such as Intune or Group Policy. About 13 MB.
+- **Portable zip:** no install; unzip anywhere and run Cleenico.exe. About 17 MB.
+
+If Windows shows "Windows protected your PC", that is because the app is new to Windows: click More info, then Run anyway.
+
+Download page: https://cleenico.com/download (always has the latest version).
+
+## Frequently asked questions
+
+### What is Cleenico?
+
+Cleenico is free clinic management software for doctors. It keeps patient records and every visit in one place, writes prescriptions in about a minute and prints them on your own letterhead, A5 or A4. It runs on a Windows PC without internet, or on your clinic’s own server for every device.
+
+### Is Cleenico really free?
+
+Yes. The Windows app is free to download and use, with no limit on patients, visits, prescriptions or staff logins. There is no sign-up, no card and no trial that runs out. For on-premise, any fee for setting up your server is agreed with you in writing before we start.
+
+### Who is Cleenico for?
+
+Doctors who run their own clinic, from a doctor working alone at one desk to a clinic with staff at the front desk and more than one device. It suits any speciality: each visit records the complaint, diagnosis, medicines, advice and follow-up.
+
+### Do I need to sign up or create an online account?
+
+No. There is no online sign-up and no cloud account. The first time you open the Windows app, you create your own login on that computer. With on-premise, the accounts live on your own server.
+
+### How do I install the Windows app?
+
+Download the installer from the [download page](https://cleenico.com/download) and run it. It works on 64-bit Windows 10 and 11 and needs no admin rights. If Windows shows “Windows protected your PC”, click More info, then Run anyway.
+
+### Does it work without internet?
+
+Yes. The Windows app works fully offline and saves everything on the computer. On-premise runs on your clinic network, so it doesn’t need the internet either.
+
+### Where is my patient data stored?
+
+With the Windows app it stays on that PC. With on-premise it is on your own server. There is no shared cloud. Prescriptions are never saved as files, only as data.
+
+### Can I use it on my phone, tablet or Mac?
+
+Yes, with on-premise: Cleenico opens in the browser on any phone, tablet or computer on your clinic network, and you can add it to the home screen like an app. The Windows app runs only on a Windows PC.
+
+### Can my staff have their own logins?
+
+Yes. Add as many users as you need, make them inactive or reset their passwords from the Users page. With on-premise they can all work at the same time, each on their own device. The Windows app is used by one person at a time on that PC.
+
+### Can I use my own letterhead?
+
+Yes. Add your name, qualifications, registration number, clinic details, two locations with timings, a footer note and a signature line. Choose A5 or A4, one of three templates and the layout of your letterhead.
+
+### Can I print an old prescription again?
+
+Any time. Every visit in the patient history has a Prescription button that rebuilds it from the visit data, so you can print it or save it as a PDF, whether the visit was today or years ago.
+
+### How do backups work?
+
+The Windows app makes a backup every day and keeps the last 14. You can also download a backup from Settings whenever you like. With on-premise, backups run on your own server.
+
+## What Cleenico is not
+
+Cleenico is a tool for keeping patient records and printing prescriptions. It does not suggest diagnoses, medicines or doses, and it is not a medical device. Every clinical decision and every prescription is the responsibility of the doctor who writes it. Names and cases shown on the website are made up, for illustration.
+
+## Contact
+
+Book a live demo, ask about on-premise setup or ask a question through the form at https://cleenico.com/#contact.
+
+- Terms of Service: https://cleenico.com/terms
+- Privacy Policy: https://cleenico.com/privacy
+- Disclaimer: https://cleenico.com/disclaimer

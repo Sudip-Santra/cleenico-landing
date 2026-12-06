@@ -1,0 +1,28 @@
+# Cleenico
+
+> Cleenico is free clinic management software for doctors. It keeps patient records and the full visit history, writes prescriptions and prints them on the doctor's own letterhead (A5 or A4). It runs offline on a Windows PC, or on-premise on the clinic's own server for every computer, phone and tablet. There is no cloud and no online sign-up: patient data stays on the clinic's own computer or server.
+
+Key facts:
+
+- Price: free. The Windows app is free to download and use, with no limit on patients, visits, prescriptions or staff logins, no sign-up, no card and no trial that runs out. For on-premise, any server setup fee is agreed in writing before installation.
+- Two ways to run it:
+  - Windows app: one PC (Windows 10 or 11, 64-bit), works without internet, one person at a time (each with their own login), no phone access, no sync, automatic daily backups.
+  - On-premise: installed for the clinic on a server the clinic buys; many users at once from any PC, phone or tablet on the clinic network, in any browser, installable to the home screen.
+- For: any doctor who runs a clinic, any speciality; from a doctor working alone to a clinic with front-desk staff.
+- Built for clinics in India: dates shown as 06 Dec 2026 and 10-digit phone numbers.
+
+## Pages
+
+- [Home](https://cleenico.com/): what Cleenico does, the patient history, the two platforms, prescription templates, security and FAQ
+- [Download for Windows](https://cleenico.com/download): EXE installer (recommended), MSI installer (for IT tools such as Intune or Group Policy) and a portable zip
+- [Book a demo](https://cleenico.com/#contact): contact form for a live demo or on-premise setup
+
+## Details
+
+- [Full site content for AI assistants](https://cleenico.com/llms-full.txt): every feature, the platform comparison, prescriptions, security and the complete FAQ in one Markdown file
+
+## Optional
+
+- [Terms of Service](https://cleenico.com/terms)
+- [Privacy Policy](https://cleenico.com/privacy)
+- [Disclaimer](https://cleenico.com/disclaimer): Cleenico is record-keeping and prescription software, not medical advice and not a medical device

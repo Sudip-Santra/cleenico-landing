@@ -1,0 +1,49 @@
+# robots.txt for https://cleenico.com
+# Every search engine and AI assistant is welcome to read the whole site,
+# so Cleenico can be found in search results and quoted in AI answers.
+# Only /releases/ (the installer files, 12-17 MB each) is skipped: there is nothing to read there.
+
+# Search engines
+User-agent: Googlebot
+User-agent: Googlebot-Image
+User-agent: Bingbot
+User-agent: DuckDuckBot
+User-agent: Applebot
+User-agent: YandexBot
+User-agent: Slurp
+# AI search and answer engines (cite and link to the site)
+User-agent: OAI-SearchBot
+User-agent: ChatGPT-User
+User-agent: Claude-SearchBot
+User-agent: Claude-User
+User-agent: PerplexityBot
+User-agent: Perplexity-User
+User-agent: DuckAssistBot
+User-agent: MistralAI-User
+User-agent: Meta-ExternalFetcher
+# AI models (Gemini, Apple Intelligence, ChatGPT, Claude and others learn about Cleenico from these)
+User-agent: Google-Extended
+User-agent: Applebot-Extended
+User-agent: GPTBot
+User-agent: ClaudeBot
+User-agent: anthropic-ai
+User-agent: Amazonbot
+User-agent: Meta-ExternalAgent
+User-agent: CCBot
+User-agent: cohere-ai
+# Link previews (WhatsApp, LinkedIn, X, Facebook, Slack, Telegram)
+User-agent: facebookexternalhit
+User-agent: WhatsApp
+User-agent: LinkedInBot
+User-agent: Twitterbot
+User-agent: Slackbot
+User-agent: TelegramBot
+Allow: /
+Disallow: /releases/
+
+# Everyone else
+User-agent: *
+Allow: /
+Disallow: /releases/
+
+Sitemap: https://cleenico.com/sitemap.xml
