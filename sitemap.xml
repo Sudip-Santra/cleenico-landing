@@ -10,6 +10,10 @@
     <image:image>
       <image:loc>https://cleenico.com/img/cleenico-banner.jpg</image:loc>
     </image:image>
+  </url>
+  <url>
+    <loc>https://cleenico.com/previews</loc>
+    <lastmod>2026-12-06</lastmod>
     <image:image>
       <image:loc>https://cleenico.com/img/screens/cleenico-dashboard.webp</image:loc>
     </image:image>

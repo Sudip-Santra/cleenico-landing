@@ -14,6 +14,7 @@ Key facts:
 ## Pages
 
 - [Home](https://cleenico.com/): what Cleenico does, the patient history, the two platforms, prescription templates, security and FAQ
+- [Previews](https://cleenico.com/previews): every screen of the app, on a computer and on Android and iPhone, with captions
 - [Download for Windows](https://cleenico.com/download): EXE installer (recommended), MSI installer (for IT tools such as Intune or Group Policy) and a portable zip
 - [Book a demo](https://cleenico.com/#contact): contact form for a live demo or on-premise setup
 

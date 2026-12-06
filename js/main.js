@@ -198,6 +198,23 @@
     banner.querySelector(`[data-consent="${getConsent() === 'granted' ? 'granted' : 'denied'}"]`).focus({ preventScroll: true });
   });
 
+  /* ---- Screenshots page: click a picture to see it larger (native <dialog>; Esc, ×, or a click outside closes) ---- */
+  const zoom = document.querySelector('[data-zoom-dialog]');
+  if (zoom && zoom.showModal) {
+    const zImg = zoom.querySelector('img'), zCap = zoom.querySelector('.zoom-cap');
+    document.querySelectorAll('[data-zoom]').forEach((btn) => {
+      btn.addEventListener('click', () => {
+        const img = btn.querySelector('img'), fig = btn.closest('figure');
+        zImg.src = img.currentSrc || img.src;
+        zImg.alt = img.alt;
+        zImg.classList.toggle('is-bare', fig.classList.contains('is-bare'));
+        zCap.textContent = fig.querySelector('h3')?.textContent || '';
+        zoom.showModal();
+      });
+    });
+    zoom.addEventListener('click', (e) => { if (e.target === zoom || e.target === zImg) zoom.close(); });
+  }
+
   /* ---- Reveal on load / scroll ---- */
   const items = document.querySelectorAll('.reveal');
   if (reduce || !('IntersectionObserver' in window)) {

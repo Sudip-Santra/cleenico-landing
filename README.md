@@ -13,7 +13,7 @@
 <p align="center">
   <a href="https://cleenico.com"><strong>cleenico.com</strong></a> ·
   <a href="https://cleenico.com/download"><strong>Download for Windows</strong></a> ·
-  <a href="#screenshots"><strong>Screenshots</strong></a> ·
+  <a href="#previews"><strong>Previews</strong></a> ·
   <a href="#whats-in-this-repository"><strong>Website code</strong></a>
 </p>
 
@@ -59,7 +59,7 @@ Find the patient, write the prescription, print it on your letterhead. **The who
 
 ---
 
-## Screenshots
+## Previews
 
 > All names, phone numbers and cases below are demo data.
 
@@ -94,7 +94,7 @@ Fully responsive, with a bottom tab bar and bottom-sheet forms (on-premise).
 <img src="img/screens/cleenico-mobile.webp" alt="Cleenico on a phone: dashboard, patient history, new prescription and new patient" width="100%">
 
 <details>
-<summary><strong>More screenshots</strong>: sign-in, patients, new patient, users, theme, dark mode</summary>
+<summary><strong>More previews</strong>: sign-in, patients, new patient, users, theme, dark mode</summary>
 
 <br>
 
@@ -114,6 +114,7 @@ Fully responsive, with a bottom tab bar and bottom-sheet forms (on-premise).
 
 ```
 index.html              Home: product, patient history, platforms, prescriptions, security, FAQ, contact
+previews/index.html     Previews: every app screenshot with captions, click to enlarge
 download/index.html     Windows download page (reads /releases/latest.json)
 terms/  privacy/  disclaimer/   Legal pages
 css/style.css           All styles (hand-written, no framework)

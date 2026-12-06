@@ -4,6 +4,7 @@
 
 Website: https://cleenico.com/
 Download (Windows): https://cleenico.com/download
+Previews: https://cleenico.com/previews
 Book a demo: https://cleenico.com/#contact
 Last updated: 06 Dec 2026
 
@@ -84,7 +85,7 @@ Download page: https://cleenico.com/download (always has the latest version).
 
 ## Screenshots
 
-All names, phone numbers and cases in the screenshots are demo data.
+All names, phone numbers and cases in the screenshots are demo data. See them all at https://cleenico.com/previews.
 
 - [Dashboard](https://cleenico.com/img/screens/cleenico-dashboard.webp): patient search, today's visits and recently added patients
 - [Patient history](https://cleenico.com/img/screens/cleenico-patient-history.webp): every visit on one page, latest first, with medicines and follow-up
