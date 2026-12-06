@@ -1360,11 +1360,17 @@ html { -webkit-tap-highlight-color: transparent; }
 }
 
 /* Enlarged view (native <dialog>) */
-.zoom { width: min(1600px, 96vw); max-width: none; max-height: 94dvh; padding: 0; border: 0; background: transparent; overflow: visible; }
+/* The dialog fills the screen and centres the picture (the global "* { margin: 0 }" removes the browser's own centring).
+   Only the picture and caption animate: a transform on the dialog would move the fixed × button while it runs. */
+.zoom {
+  width: 100vw; height: 100dvh; max-width: none; max-height: none; margin: 0; padding: 24px clamp(12px, 2vw, 32px);
+  border: 0; background: transparent; overflow: hidden;
+}
+.zoom[open] { display: flex; flex-direction: column; align-items: center; justify-content: center; }
 .zoom::backdrop { background: rgb(11 13 14 / .86); }
-.zoom[open] { animation: zoom-in .28s var(--ease); }
+.zoom[open] img, .zoom[open] .zoom-cap { animation: zoom-in .28s var(--ease); }
 @keyframes zoom-in { from { opacity: 0; transform: scale(.97); } }
-.zoom img { display: block; width: auto; max-width: 100%; max-height: calc(94dvh - 48px); margin: 0 auto; background: #fff; }
+.zoom img { display: block; width: auto; max-width: min(1600px, 100%); max-height: calc(100dvh - 120px); margin: 0 auto; background: #fff; }
 .zoom img.is-bare { background: transparent; }
 .zoom-cap { margin-top: 12px; text-align: center; font-size: 14px; color: rgb(255 255 255 / .85); }
 .zoom-close {
@@ -1373,7 +1379,7 @@ html { -webkit-tap-highlight-color: transparent; }
 }
 .zoom-close:hover { background: rgb(255 255 255 / .12); }
 html:has(.zoom[open]) { overflow: hidden; }
-@media (prefers-reduced-motion: reduce) { .zoom[open] { animation: none; } }
+@media (prefers-reduced-motion: reduce) { .zoom[open] img, .zoom[open] .zoom-cap { animation: none; } }
 
 /* ===== Previews page hero: the home hero's gradient + grain + column grid. The first screenshot sits in it,
    and a page-coloured panel behind the picture's lower half makes the colour stop halfway down it ===== */
