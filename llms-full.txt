@@ -82,6 +82,21 @@ If Windows shows "Windows protected your PC", that is because the app is new to 
 
 Download page: https://cleenico.com/download (always has the latest version).
 
+## Screenshots
+
+All names, phone numbers and cases in the screenshots are demo data.
+
+- [Dashboard](https://cleenico.com/img/screens/cleenico-dashboard.webp): patient search, today's visits and recently added patients
+- [Patient history](https://cleenico.com/img/screens/cleenico-patient-history.webp): every visit on one page, latest first, with medicines and follow-up
+- [New prescription](https://cleenico.com/img/screens/cleenico-new-prescription.webp): visit, medicines, advice and follow-up on one screen
+- [Printed prescription](https://cleenico.com/img/screens/cleenico-prescription-print.webp): on the clinic's own letterhead, A5 or A4
+- [Prescription template](https://cleenico.com/img/screens/cleenico-prescription-template.webp): Classic, Modern or Minimal, with live preview
+- [On a phone](https://cleenico.com/img/screens/cleenico-mobile.webp): dashboard, patient history, new prescription and new patient
+- [Patient list](https://cleenico.com/img/screens/cleenico-patient-list.webp): live search by name, phone or patient ID
+- [New patient](https://cleenico.com/img/screens/cleenico-new-patient.webp): name, phone and age or date of birth
+- [Users](https://cleenico.com/img/screens/cleenico-users.webp): staff accounts, active or inactive, no roles
+- [Dark mode](https://cleenico.com/img/screens/cleenico-dashboard-dark-mode.webp)
+
 ## Frequently asked questions
 
 ### What is Cleenico?

@@ -7,6 +7,48 @@
     <image:image>
       <image:loc>https://cleenico.com/img/og.jpg</image:loc>
     </image:image>
+    <image:image>
+      <image:loc>https://cleenico.com/img/cleenico-banner.jpg</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://cleenico.com/img/screens/cleenico-dashboard.webp</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://cleenico.com/img/screens/cleenico-patient-history.webp</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://cleenico.com/img/screens/cleenico-new-prescription.webp</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://cleenico.com/img/screens/cleenico-prescription-print.webp</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://cleenico.com/img/screens/cleenico-prescription-template.webp</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://cleenico.com/img/screens/cleenico-mobile.webp</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://cleenico.com/img/screens/cleenico-patient-list.webp</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://cleenico.com/img/screens/cleenico-new-patient.webp</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://cleenico.com/img/screens/cleenico-users.webp</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://cleenico.com/img/screens/cleenico-theme-settings.webp</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://cleenico.com/img/screens/cleenico-dashboard-dark-mode.webp</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://cleenico.com/img/screens/cleenico-patient-history-dark-mode.webp</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://cleenico.com/img/screens/cleenico-sign-in.webp</image:loc>
+    </image:image>
   </url>
   <url>
     <loc>https://cleenico.com/download</loc>

@@ -46,8 +46,12 @@ AddType application/zip .zip
 
 # Text files in UTF-8 (robots.txt, llms.txt, llms-full.txt, sitemap.xml, site.webmanifest)
 AddType application/manifest+json .webmanifest
+AddType image/webp .webp
 AddType text/plain .txt
 AddCharset utf-8 .html .css .js .json .txt .xml .webmanifest .svg
+
+# Repository files are not part of the website: answer 404
+RedirectMatch 404 ^/(README\.md|\.gitignore|\.git(/.*)?)$
 
 # Unknown pages go home
 ErrorDocument 404 /

@@ -19,7 +19,10 @@ Key facts:
 
 ## Details
 
-- [Full site content for AI assistants](https://cleenico.com/llms-full.txt): every feature, the platform comparison, prescriptions, security and the complete FAQ in one Markdown file
+- [Full site content for AI assistants](https://cleenico.com/llms-full.txt): every feature, the platform comparison, prescriptions, security, screenshots and the complete FAQ in one Markdown file
+- [Screenshot: patient history](https://cleenico.com/img/screens/cleenico-patient-history.webp): every visit of a patient on one page
+- [Screenshot: new prescription](https://cleenico.com/img/screens/cleenico-new-prescription.webp): writing a prescription
+- [Screenshot: printed prescription](https://cleenico.com/img/screens/cleenico-prescription-print.webp): on the clinic's own letterhead
 
 ## Optional
 
