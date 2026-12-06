@@ -143,6 +143,10 @@ Every page is a folder with an `index.html`, served without the slash or the fil
 
 Google Analytics is in the `<head>` of every page with **Google Consent Mode v2**: analytics and ads are *denied* by default, so no cookie is set. The cookie card (bottom right, `js/main.js`) switches analytics to *granted* only when the visitor clicks **Accept**; ads always stay denied. **Cookie Settings** in the footer brings the card back. The Privacy Policy (section 3) describes exactly this.
 
+## Changing CSS or JS
+
+The site is behind Cloudflare, which caches `css/style.css` and `js/main.js`. Every page links them with a version, e.g. `/css/style.css?v=20261206`. **After changing either file, bump that number in all five pages** (today's date works), or visitors keep getting the old file.
+
 ## Run it locally
 
 ```bash
