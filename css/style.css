@@ -1294,29 +1294,34 @@ html { -webkit-tap-highlight-color: transparent; }
 }
 @media (prefers-reduced-motion: reduce) { .consent { transition: none; } }
 
-/* ===== Top stripe (white): on-premise note above the menu bar; folds away once the page scrolls ===== */
-:root { --strip-h: 40px; }
+/* ===== Top stripe (white): on-premise note above the menu bar; folds away once the page scrolls.
+   Desktop: one centred line. Below 860px: a slow marquee (the item is doubled so the loop is seamless). ===== */
+:root { --strip-h: 32px; }
 .topstrip {
   height: var(--strip-h); overflow: hidden; margin-inline: calc(-1 * clamp(20px, 5vw, 80px));
   background: #fff; border-bottom: 1px solid var(--line);
   transition: height .55s var(--ease), border-color .4s var(--ease);
 }
-.topstrip-in {
-  display: flex; align-items: center; justify-content: center; gap: 12px; height: 100%; padding-inline: 16px;
-  font-size: 13.5px; color: var(--text); white-space: nowrap;
-}
-.topstrip-tag { font-size: 11.5px; letter-spacing: .04em; color: var(--brand); padding: 3px 8px; border: 1px solid color-mix(in srgb, var(--brand) 35%, transparent); border-radius: 999px; line-height: 1; }
-.topstrip-long, .topstrip-short { overflow: hidden; text-overflow: ellipsis; }
-.topstrip-short { display: none; }
-.topstrip-cta { font-weight: 500; color: var(--ink); }
-.topstrip-cta span { display: inline-block; transition: transform .25s var(--ease); }
-@media (hover:hover) and (pointer:fine) { .topstrip-in:hover .topstrip-cta span { transform: translateX(3px); } .topstrip-in:hover .topstrip-cta { color: var(--brand); } }
+.topstrip-in { display: flex; align-items: center; justify-content: center; height: 100%; overflow: hidden; font-size: 12.5px; color: var(--text); white-space: nowrap; }
+.topstrip-track { display: flex; }
+.topstrip-item { display: inline-flex; align-items: center; gap: 10px; }
+.topstrip-dup { display: none; }
+.topstrip-tag { font-size: 10.5px; letter-spacing: .04em; color: var(--brand); padding: 2px 7px; border: 1px solid color-mix(in srgb, var(--brand) 35%, transparent); border-radius: 999px; line-height: 1.2; }
+.topstrip-cta { display: inline-flex; align-items: center; gap: 4px; font-weight: 500; color: var(--ink); }
+.topstrip-arrow { transition: transform .25s var(--ease); }
+@media (hover:hover) and (pointer:fine) { .topstrip-in:hover .topstrip-arrow { transform: translateX(3px); } .topstrip-in:hover .topstrip-cta { color: var(--brand); } }
 .nav.is-scrolled .topstrip { height: 0; border-bottom-color: transparent; }
 .grid-lines { top: calc(64px + var(--strip-h)); }
-@media (max-width: 860px) { .topstrip-long { display: none; } .topstrip-short { display: inline; } }
-@media (max-width: 640px) {
-  :root { --strip-h: 36px; }
-  .topstrip-in { gap: 8px; font-size: 12.5px; padding-inline: 12px; }
-  .topstrip-tag { display: none; }
-  .grid-lines { top: calc(64px + var(--strip-h)); }
+@keyframes topstrip-marquee { to { transform: translateX(-50%); } }
+@media (max-width: 860px) {
+  .topstrip-in { justify-content: flex-start; font-size: 12px; }
+  .topstrip-dup { display: inline-flex; }
+  .topstrip-item { padding-right: 56px; }
+  .topstrip-track { flex: none; animation: topstrip-marquee 28s linear infinite; }
+  .topstrip-in:hover .topstrip-track, .topstrip-in:active .topstrip-track { animation-play-state: paused; }
+}
+@media (max-width: 860px) and (prefers-reduced-motion: reduce) {
+  .topstrip-track { animation: none; }
+  .topstrip-dup { display: none; }
+  .topstrip-in { padding-inline: 12px; }
 }
