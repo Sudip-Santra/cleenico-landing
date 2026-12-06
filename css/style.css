@@ -1273,3 +1273,23 @@ html { -webkit-tap-highlight-color: transparent; }
 /* FAQ: links inside answers */
 .faq details p a { color: var(--brand); text-decoration: underline; text-decoration-thickness: 1px; text-underline-offset: 3px; }
 @media (hover:hover) and (pointer:fine) { .faq details p a:hover { text-decoration-thickness: 2px; } }
+
+/* ===== Cookie consent: small card, bottom right (bottom sheet edge-to-edge on phones) ===== */
+.consent {
+  position: fixed; right: 24px; bottom: 24px; z-index: 200; width: min(380px, calc(100vw - 32px));
+  padding: 20px 20px 18px; background: #fff; color: var(--text);
+  border: 1px solid var(--line-2); box-shadow: 0 18px 48px -12px rgb(11 13 14 / .22);
+  opacity: 0; transform: translateY(16px); pointer-events: none;
+  transition: opacity .32s var(--ease), transform .32s var(--ease);
+}
+.consent.is-in { opacity: 1; transform: none; pointer-events: auto; }
+.consent-title { margin: 0 0 6px; font-family: var(--f-display); font-size: 16px; font-weight: 500; color: var(--ink); letter-spacing: -.01em; }
+.consent-text { margin: 0; font-size: 13.5px; line-height: 1.55; color: var(--text); }
+.consent-text a { color: var(--brand); text-decoration: underline; text-decoration-thickness: 1px; text-underline-offset: 3px; }
+.consent-actions { display: flex; justify-content: flex-end; gap: 8px; margin-top: 16px; }
+.consent-actions .btn { min-width: 92px; }
+@media (max-width: 560px) {
+  .consent { left: 12px; right: 12px; bottom: 12px; width: auto; padding: 18px 16px 16px; }
+  .consent-actions .btn { flex: 1; }
+}
+@media (prefers-reduced-motion: reduce) { .consent { transition: none; } }

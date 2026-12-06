@@ -133,6 +133,80 @@
     });
   });
 
+  /* ---- Cookie consent + Google tag ----
+     Google Analytics (via the Google tag GTM-P4BJJ2DL) loads only after the visitor clicks Accept.
+     Before that, no Google script and no cookie. The choice is kept in localStorage ('granted' | 'denied'). */
+  const GTAG_ID = 'GTM-P4BJJ2DL';
+  const CONSENT_KEY = 'cleenico-consent';
+  const getConsent = () => { try { return localStorage.getItem(CONSENT_KEY); } catch { return null; } };
+  const setConsent = (v) => { try { localStorage.setItem(CONSENT_KEY, v); } catch { /* private mode: ask again next time */ } };
+  window.dataLayer = window.dataLayer || [];
+  function gtag() { window.dataLayer.push(arguments); } // gtag needs the real `arguments` object
+  let tagLoaded = false;
+  const loadTag = () => {
+    if (tagLoaded) return;
+    tagLoaded = true;
+    // Consent Mode v2: analytics allowed, nothing for ads
+    gtag('consent', 'default', { analytics_storage: 'granted', ad_storage: 'denied', ad_user_data: 'denied', ad_personalization: 'denied' });
+    gtag('js', new Date());
+    const s = document.createElement('script');
+    s.async = true;
+    s.src = `https://www.googletagmanager.com/gtm.js?id=${GTAG_ID}`;
+    document.head.append(s);
+  };
+  const dropAnalyticsCookies = () => {
+    const host = location.hostname.replace(/^www\./, '');
+    document.cookie.split(';').map((c) => c.split('=')[0].trim()).filter((n) => /^_ga|^_gid|^_gat/.test(n)).forEach((n) => {
+      [host, `.${host}`, ''].forEach((d) => { document.cookie = `${n}=; Max-Age=0; path=/${d ? `; domain=${d}` : ''}`; });
+    });
+  };
+
+  let banner = null;
+  const hideBanner = () => {
+    if (!banner) return;
+    const b = banner;
+    banner = null;
+    b.classList.remove('is-in');
+    setTimeout(() => b.remove(), reduce ? 0 : 320);
+  };
+  const choose = (v) => {
+    setConsent(v);
+    if (v === 'granted') loadTag();
+    else {
+      if (tagLoaded) gtag('consent', 'update', { analytics_storage: 'denied' });
+      dropAnalyticsCookies();
+    }
+    hideBanner();
+  };
+  const showBanner = () => {
+    if (banner) return;
+    banner = document.createElement('div');
+    banner.className = 'consent';
+    banner.setAttribute('role', 'region');
+    banner.setAttribute('aria-label', 'Cookie consent');
+    banner.innerHTML = '<p class="consent-title">Cookies on this website</p>'
+      + '<p class="consent-text">We use Google Analytics cookies to see how visitors use this website, only if you allow it. '
+      + 'No ads, and the Cleenico app has no trackers. <a href="/privacy#cookies">Privacy Policy</a></p>'
+      + '<div class="consent-actions">'
+      + '<button type="button" class="btn btn-sm btn-line" data-consent="denied">Decline</button>'
+      + '<button type="button" class="btn btn-sm btn-dark" data-consent="granted">Accept</button>'
+      + '</div>';
+    banner.addEventListener('click', (e) => { const b = e.target.closest('[data-consent]'); if (b) choose(b.dataset.consent); });
+    document.body.append(banner);
+    requestAnimationFrame(() => requestAnimationFrame(() => banner && banner.classList.add('is-in')));
+  };
+
+  const consent = getConsent();
+  if (consent === 'granted') loadTag();
+  else if (consent !== 'denied') setTimeout(showBanner, 800);
+  // "Cookie Settings" links (footer, privacy policy) bring the notice back
+  document.addEventListener('click', (e) => {
+    if (!e.target.closest('[data-cookie-settings]')) return;
+    e.preventDefault();
+    showBanner();
+    banner.querySelector(`[data-consent="${getConsent() === 'granted' ? 'granted' : 'denied'}"]`).focus({ preventScroll: true });
+  });
+
   /* ---- Reveal on load / scroll ---- */
   const items = document.querySelectorAll('.reveal');
   if (reduce || !('IntersectionObserver' in window)) {
