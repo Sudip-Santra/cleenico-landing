@@ -1,6 +1,17 @@
 <!DOCTYPE html>
 <html lang="en-IN">
 <head>
+  <!-- Google tag (Consent Mode v2): everything denied until the visitor clicks Accept in the cookie card (js/main.js) -->
+  <script>
+    window.dataLayer = window.dataLayer || [];
+    function gtag(){dataLayer.push(arguments);}
+    gtag('consent', 'default', {
+      analytics_storage: (function () { try { return localStorage.getItem('cleenico-consent') === 'granted' ? 'granted' : 'denied'; } catch (e) { return 'denied'; } })(),
+      ad_storage: 'denied', ad_user_data: 'denied', ad_personalization: 'denied', wait_for_update: 500
+    });
+    gtag('js', new Date());
+  </script>
+  <script async src="https://www.googletagmanager.com/gtm.js?id=GTM-P4BJJ2DL"></script>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Cleenico - Privacy Policy</title>
@@ -148,13 +159,13 @@
 <p>Cleenico is clinic management software for doctors. This policy explains what we collect through this website, and how the Cleenico app handles your clinic’s data. We keep it short and plain.</p>
 
 <h2>1. What we collect on this website</h2>
-<p>What you choose to send us: the details you type into the contact form (your name, clinic name, phone number, email, the setup you are interested in and your message), or what you write in an email to us. If you allow analytics cookies, also anonymous usage data such as the pages you visit (see section 3). There is no sign-up and no account on this website.</p>
+<p>What you choose to send us: the details you type into the contact form (your name, clinic name, phone number, email, the setup you are interested in and your message), or what you write in an email to us. Basic usage data such as the pages you visit, through Google Analytics (see section 3). There is no sign-up and no account on this website.</p>
 
 <h2>2. How we use it</h2>
 <p>We use your details only to reply to you, arrange a demo, and to quote, install and support Cleenico. We do not sell or rent your details, and we do not use them for advertising.</p>
 
 <h2 id="cookies">3. Cookies and analytics</h2>
-<p>This website uses <strong>Google Analytics</strong> (through Google Tag Manager) to count visits and see which pages are useful, <strong>only if you click Accept</strong> in the cookie notice. Until then, no Google script is loaded and no cookie is set.</p>
+<p>This website uses <strong>Google Analytics</strong> (through the Google tag) to count visits and see which pages are useful. It uses Google Consent Mode: <strong>no analytics cookie is set unless you click Accept</strong> in the cookie notice. Until you accept, or if you decline, the Google tag still sends Google basic, cookieless signals (such as that a page was viewed), which Google uses to estimate visit counts without identifying you.</p>
 <ul>
 <li><strong>What it collects:</strong> pages visited, how you arrived (for example from a search), your approximate location (city or region), device and browser type. It does not collect your name, phone number or anything you type in the contact form.</li>
 <li><strong>Cookies:</strong> Google Analytics sets cookies named <code>_ga</code> and <code>_ga_*</code>, which last up to 2 years.</li>
