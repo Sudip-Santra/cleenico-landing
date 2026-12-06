@@ -1037,7 +1037,9 @@ h1, h2, h3 { font-family: var(--f-display); font-optical-sizing: auto; color: va
    ========================================================================== */
 .legal-hero {
   position: relative; isolation: isolate; overflow: hidden; color: #fff;
-  padding: clamp(140px, 16vw, 190px) 0 clamp(48px, 6vw, 72px);
+  /* same space above the eyebrow (below the menu bar's line) as below the date */
+  --hero-gap: clamp(56px, 7vw, 96px);
+  padding: calc(var(--strip-h) + 64px + var(--hero-gap)) 0 var(--hero-gap);
   background: linear-gradient(125deg, #0b5d56 0%, var(--brand) 35%, #0e7490 70%, #1f4f86 100%);
 }
 .legal-hero::after {
@@ -1296,28 +1298,31 @@ html { -webkit-tap-highlight-color: transparent; }
 
 /* ===== Top stripe (white): on-premise note above the menu bar; folds away once the page scrolls.
    Desktop: one centred line. Below 860px: a slow marquee (the item is doubled so the loop is seamless). ===== */
-:root { --strip-h: 32px; }
+:root { --strip-h: 28px; }
 .topstrip {
   height: var(--strip-h); overflow: hidden; margin-inline: calc(-1 * clamp(20px, 5vw, 80px));
-  background: #fff; border-bottom: 1px solid var(--line);
-  transition: height .55s var(--ease), border-color .4s var(--ease);
+  background: #fff;
+  transition: height .55s var(--ease);
 }
 .topstrip-in { display: flex; align-items: center; justify-content: center; height: 100%; overflow: hidden; font-size: 12.5px; color: var(--text); white-space: nowrap; }
 .topstrip-track { display: flex; }
 .topstrip-item { display: inline-flex; align-items: center; gap: 10px; }
 .topstrip-dup { display: none; }
-.topstrip-tag { font-size: 10.5px; letter-spacing: .04em; color: var(--brand); padding: 2px 7px; border: 1px solid color-mix(in srgb, var(--brand) 35%, transparent); border-radius: 999px; line-height: 1.2; }
+.topstrip-tag { font-weight: 500; color: var(--brand); }
+.topstrip-sep { color: var(--muted); opacity: .55; margin-inline: -2px; }
 .topstrip-cta { display: inline-flex; align-items: center; gap: 4px; font-weight: 500; color: var(--ink); }
 .topstrip-arrow { transition: transform .25s var(--ease); }
 @media (hover:hover) and (pointer:fine) { .topstrip-in:hover .topstrip-arrow { transform: translateX(3px); } .topstrip-in:hover .topstrip-cta { color: var(--brand); } }
-.nav.is-scrolled .topstrip { height: 0; border-bottom-color: transparent; }
+.nav.is-scrolled .topstrip { height: 0; visibility: hidden; transition: height .55s var(--ease), visibility 0s .55s; }
 .grid-lines { top: calc(64px + var(--strip-h)); }
 @keyframes topstrip-marquee { to { transform: translateX(-50%); } }
+@keyframes topstrip-enter { from { transform: translateX(50vw); } to { transform: translateX(0); } }
 @media (max-width: 860px) {
   .topstrip-in { justify-content: flex-start; font-size: 12px; }
   .topstrip-dup { display: inline-flex; }
   .topstrip-item { padding-right: 56px; }
-  .topstrip-track { flex: none; animation: topstrip-marquee 28s linear infinite; }
+  /* enters from the centre first (duration set in main.js so the speed matches the loop), then loops */
+  .topstrip-track { flex: none; animation: topstrip-enter var(--strip-enter, 13s) linear, topstrip-marquee 28s linear var(--strip-enter, 13s) infinite; }
   .topstrip-in:hover .topstrip-track, .topstrip-in:active .topstrip-track { animation-play-state: paused; }
 }
 @media (max-width: 860px) and (prefers-reduced-motion: reduce) {

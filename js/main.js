@@ -7,6 +7,14 @@
   /* ---- Footer year: always the current year ---- */
   document.querySelectorAll('[data-year]').forEach((el) => { el.textContent = new Date().getFullYear(); });
 
+  /* ---- Top stripe marquee (phones): the text starts at the centre of the screen and moves left,
+     at the same speed as the loop. The loop moves one item in 28s (CSS), so the half-screen entry takes (width / 2) / (item / 28) seconds. ---- */
+  const stripTrack = document.querySelector('.topstrip-track');
+  if (stripTrack) {
+    const item = stripTrack.firstElementChild.offsetWidth;
+    if (item) stripTrack.style.setProperty('--strip-enter', `${(window.innerWidth / 2 / (item / 28)).toFixed(2)}s`);
+  }
+
   /* ---- Navbar: turns into a floating pill once the page scrolls ---- */
   const nav = document.querySelector('[data-nav]');
   // Two thresholds, so the bar doesn't flicker when the page rests right at the edge
