@@ -1408,3 +1408,16 @@ html:has(.zoom[open]) { overflow: hidden; }
 .shots-page .shots-sec:first-child { margin-top: 0; }
 .shots-sec { scroll-margin-top: 96px; }
 @media (max-width: 560px) { .pv-jump .btn { flex: 1 1 auto; } }
+
+/* Download page: the page top is white, so the top stripe uses the brand gradient with white text */
+.page-download .topstrip { background: linear-gradient(90deg, #0b5d56 0%, var(--brand) 35%, #0e7490 70%, #4338ca 100%); }
+.page-download .topstrip { position: relative; isolation: isolate; }
+.page-download .topstrip::after { /* the same grain as the hero */
+  content: ""; position: absolute; inset: 0; z-index: -1; opacity: .35; mix-blend-mode: overlay; pointer-events: none;
+  background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='180' height='180'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.9' numOctaves='2' stitchTiles='stitch'/%3E%3CfeColorMatrix values='0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 1.4 -.2'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)'/%3E%3C/svg%3E");
+}
+.page-download .topstrip-in { color: rgb(255 255 255 / .88); }
+.page-download .topstrip-tag { color: #a7f3d0; }
+.page-download .topstrip-sep { color: #fff; opacity: .45; }
+.page-download .topstrip-cta { color: #fff; }
+@media (hover:hover) and (pointer:fine) { .page-download .topstrip-in:hover .topstrip-cta { color: #a7f3d0; } }
