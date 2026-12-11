@@ -9,6 +9,9 @@ Key facts:
   - Windows app: one PC (Windows 10 or 11, 64-bit), works without internet, one person at a time (each with their own login), no phone access, no sync, automatic daily backups.
   - On-premise: installed for the clinic on a server the clinic buys; many users at once from any PC, phone or tablet on the clinic network, in any browser, installable to the home screen.
 - For: any doctor who runs a clinic, any speciality; from a doctor working alone to a clinic with front-desk staff.
+- Languages: each user picks English, Marathi (मराठी) or Hindi (हिन्दी) for the app; prescriptions print in English, Marathi or Hindi (letterhead, labels, dates, when to take, duration and frequency). Typed text such as medicine names stays as typed.
+- Medicine suggestions: while typing a medicine, Cleenico suggests medicines the clinic has already prescribed and fills in the dose, frequency and duration from the last time. No built-in drug list; it never recommends a medicine or dose.
+- Speciality: each user picks a speciality (General, Skin & Hair, Dental, Child, Women's health, Bones & Joints, ENT, Eye, Heart, Mind) so the examples in the forms fit their practice.
 - Built for clinics in India: dates shown as 06 Dec 2026 and 10-digit phone numbers.
 
 ## Pages

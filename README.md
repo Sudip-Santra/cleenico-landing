@@ -40,7 +40,8 @@ Find the patient, write the prescription, print it on your letterhead. **The who
 | | |
 |---|---|
 | 🗂️ **Every visit on one page** | Open a patient and their whole history is there, latest visit first: complaint, diagnosis, medicines and follow-up. |
-| ✍️ **Prescriptions in a minute** | Dose, frequency like `1-0-1`, timing and duration. **Repeat last** copies the previous visit's medicines; follow-up in one tap. |
+| ✍️ **Prescriptions in a minute** | Dose, frequency like `1-0-1`, timing and duration. **Medicine suggestions** from the clinic's own past prescriptions; **Repeat last** copies the previous visit's medicines; follow-up in one tap. |
+| 🌐 **Multi-language support** | Each user picks the app language; prescriptions print in English, Marathi or Hindi, letterhead and dates included. |
 | 🖨️ **Your letterhead, your way** | Three templates, A5 or A4, three letterhead layouts, two clinic locations, live preview. Reprint any visit, even years old. |
 | 🔒 **Your data stays with you** | No cloud and no online sign-up. Data lives on the clinic's own PC or server. |
 | 👥 **Staff accounts, no fuss** | Add users, make them inactive, reset passwords. No roles to set up. |

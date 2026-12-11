@@ -6,7 +6,7 @@ Website: https://cleenico.com/
 Download (Windows): https://cleenico.com/download
 Previews: https://cleenico.com/previews
 Book a demo: https://cleenico.com/#contact
-Last updated: 06 Dec 2026
+Last updated: 11 Dec 2026
 
 ## What Cleenico does
 
@@ -27,10 +27,12 @@ Open a patient and their whole history is there, latest visit first. No files to
 ## Features
 
 - **Patients in seconds:** only name, phone and age. Enter an age or a date of birth and the other is worked out.
+- **Multi-language support (English, Marathi, Hindi):** each user picks the app language (English, मराठी or हिन्दी). The prescription has its own language: the same as the app, or always English, Marathi or Hindi. The letterhead, labels, dates (in Devanagari digits), when to take, duration and frequency print in that language; what the doctor types stays as typed.
+- **Medicine suggestions:** start typing a medicine and pick from the medicines the clinic has prescribed before, best matches first. Picking one fills in the dose, frequency, duration, when to take and instructions from the last time. No built-in drug list. Dosage, frequency such as 1-0-1, timing (before or after food, empty stomach, bedtime) and duration; repeat the last visit's medicines with one click.
 - **Follow-up in one tap:** +3 days, +1 week, +2 weeks or +1 month. The date prints on the prescription and shows in the history.
-- **Fast medicine entry:** dosage, frequency such as 1-0-1, timing (before or after food, empty stomach, bedtime) and duration. Repeat the last visit's medicines with one click.
 - **Your letterhead:** three templates, A5 or A4, your clinic details, two locations with timings, a footer note and a signature line.
 - **Staff accounts:** add users, make them inactive, reset passwords. No complicated roles to set up.
+- **Speciality:** each user picks a speciality (General, Skin & Hair, Dental, Child, Women's health, Bones & Joints, ENT, Eye, Heart, Mind) so the examples in the forms fit their practice.
 - **Your colour, light or dark:** pick a theme colour and the whole app follows. Dark mode for late evenings.
 
 ## Two ways to run it
@@ -110,7 +112,7 @@ Yes. The Windows app is free to download and use, with no limit on patients, vis
 
 ### Who is Cleenico for?
 
-Doctors who run their own clinic, from a doctor working alone at one desk to a clinic with staff at the front desk and more than one device. It suits any speciality: each visit records the complaint, diagnosis, medicines, advice and follow-up.
+Doctors who run their own clinic, from a doctor working alone at one desk to a clinic with staff at the front desk and more than one device. It suits any speciality: each visit records the complaint, diagnosis, medicines, advice and follow-up, and each user picks their speciality so the examples in the forms fit their practice.
 
 ### Do I need to sign up or create an online account?
 
@@ -140,6 +142,14 @@ Yes. Add as many users as you need, make them inactive or reset their passwords 
 
 Yes. Add your name, qualifications, registration number, clinic details, two locations with timings, a footer note and a signature line. Choose A5 or A4, one of three templates and the layout of your letterhead.
 
+### Can Cleenico print prescriptions in Marathi or Hindi?
+
+Yes. Each user picks English, Marathi or Hindi for the app, and the prescription has its own language: the same as the app, or always English, Marathi or Hindi. The letterhead, labels, dates, when to take, duration and frequency print in that language. What the doctor types, such as medicine names and advice, stays exactly as typed.
+
+### Does Cleenico suggest medicines as I type?
+
+It suggests only medicines your clinic has already prescribed. Start typing a name and pick it from the list; the dose, frequency, duration and instructions from the last time fill in, and you can change anything. There is no built-in drug list and Cleenico never recommends a medicine or dose.
+
 ### Can I print an old prescription again?
 
 Any time. Every visit in the patient history has a Prescription button that rebuilds it from the visit data, so you can print it or save it as a PDF, whether the visit was today or years ago.
@@ -150,7 +160,7 @@ The Windows app makes a backup every day and keeps the last 14. You can also dow
 
 ## What Cleenico is not
 
-Cleenico is a tool for keeping patient records and printing prescriptions. It does not suggest diagnoses, medicines or doses, and it is not a medical device. Every clinical decision and every prescription is the responsibility of the doctor who writes it. Names and cases shown on the website are made up, for illustration.
+Cleenico is a tool for keeping patient records and printing prescriptions. It does not recommend diagnoses, medicines or doses, and it is not a medical device. Its medicine suggestions only offer medicines your clinic has already entered, with the dose last written for them, for the doctor to check and change. Every clinical decision and every prescription is the responsibility of the doctor who writes it. Names and cases shown on the website are made up, for illustration.
 
 ## Contact
 

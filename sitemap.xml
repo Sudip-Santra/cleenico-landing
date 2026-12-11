@@ -3,7 +3,7 @@
         xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
   <url>
     <loc>https://cleenico.com/</loc>
-    <lastmod>2026-12-06</lastmod>
+    <lastmod>2026-12-11</lastmod>
     <image:image>
       <image:loc>https://cleenico.com/img/og.jpg</image:loc>
     </image:image>
@@ -56,7 +56,7 @@
   </url>
   <url>
     <loc>https://cleenico.com/download</loc>
-    <lastmod>2026-12-06</lastmod>
+    <lastmod>2026-12-11</lastmod>
   </url>
   <url>
     <loc>https://cleenico.com/terms</loc>
@@ -68,6 +68,6 @@
   </url>
   <url>
     <loc>https://cleenico.com/disclaimer</loc>
-    <lastmod>2026-12-06</lastmod>
+    <lastmod>2026-12-11</lastmod>
   </url>
 </urlset>
