@@ -75,7 +75,7 @@ Patient records stay private, stay put and are never thrown away by accident.
 
 ## Download for Windows
 
-Free download, current version 1.1.0 (05 Dec 2026). Works on Windows 10 or 11, 64-bit. No internet needed.
+Free download, current version 1.2.0 (11 Dec 2026). Works on Windows 10 or 11, 64-bit. No internet needed.
 
 - **EXE installer (recommended):** double-click to install; no admin rights needed. About 12 MB.
 - **MSI installer:** the same app, for IT tools such as Intune or Group Policy. About 13 MB.
